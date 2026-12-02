@@ -29443,5 +29443,70 @@
     "sixth": "75, 57, 94",
     "seventh": "44",
     "eighth": "55"
+  },
+  {
+    "date": "2026-12-02",
+    "station": "Bến Tre",
+    "special": "24",
+    "first": "37",
+    "second": "86",
+    "third": "41, 27",
+    "fourth": "47, 84, 01, 20, 82, 76, 70",
+    "fifth": "79",
+    "sixth": "73, 68, 73",
+    "seventh": "84",
+    "eighth": "52"
+  },
+  {
+    "date": "2026-12-02",
+    "station": "Cà Mau",
+    "special": "88",
+    "first": "34",
+    "second": "42",
+    "third": "95, 52",
+    "fourth": "27, 57, 57, 74, 68, 49, 56",
+    "fifth": "80",
+    "sixth": "48, 12, 60",
+    "seventh": "15",
+    "eighth": "19"
+  },
+  {
+    "date": "2026-12-02",
+    "station": "Hồ Chí Minh",
+    "special": "65",
+    "first": "46",
+    "second": "73",
+    "third": "22, 26",
+    "fourth": "91, 12, 64, 40, 22, 72, 85",
+    "fifth": "74",
+    "sixth": "91, 67, 38",
+    "seventh": "58",
+    "eighth": "50"
+  },
+  {
+    "date": "2026-12-02",
+    "station": "Vũng Tàu",
+    "special": "28",
+    "first": "93",
+    "second": "77",
+    "third": "88, 04",
+    "fourth": "43, 95, 93, 21, 59, 76, 16",
+    "fifth": "84",
+    "sixth": "70, 69, 56",
+    "seventh": "47",
+    "eighth": "42"
+  },
+  {
+    "date": "2026-12-02",
+    "station": "Đồng Tháp",
+    "special": "87",
+    "first": "54",
+    "second": "94",
+    "third": "14, 29",
+    "fourth": "38, 18, 25, 41, 77, 19, 75",
+    "fifth": "70",
+    "sixth": "50, 33, 36",
+    "seventh": "95",
+    "eighth": "51"
   }
 ]
