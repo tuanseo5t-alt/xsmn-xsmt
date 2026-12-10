@@ -22969,5 +22969,83 @@
     "sixth": "06, 88, 51",
     "seventh": "57",
     "eighth": "53"
+  },
+  {
+    "date": "2026-12-10",
+    "station": "07/12/2026",
+    "special": "26",
+    "first": "61",
+    "second": "83",
+    "third": "33, 94",
+    "fourth": "17, 14, 01, 71, 84, 44, 10",
+    "fifth": "60",
+    "sixth": "10, 22, 76",
+    "seventh": "17",
+    "eighth": "93"
+  },
+  {
+    "date": "2026-12-10",
+    "station": "Khánh Hòa",
+    "special": "33",
+    "first": "56",
+    "second": "83",
+    "third": "30, 64",
+    "fourth": "26, 07, 26, 58, 60, 13, 29",
+    "fifth": "21",
+    "sixth": "14, 69, 72",
+    "seventh": "63",
+    "eighth": "20"
+  },
+  {
+    "date": "2026-12-10",
+    "station": "Phú Yên",
+    "special": "87",
+    "first": "64",
+    "second": "72",
+    "third": "22, 92",
+    "fourth": "19, 52, 64, 20, 89, 87, 58",
+    "fifth": "90",
+    "sixth": "46, 88, 46",
+    "seventh": "68",
+    "eighth": "59"
+  },
+  {
+    "date": "2026-12-10",
+    "station": "Quảng Nam",
+    "special": "25",
+    "first": "66",
+    "second": "07",
+    "third": "42, 10",
+    "fourth": "49, 83, 68, 80, 70, 57, 84",
+    "fifth": "76",
+    "sixth": "26, 43, 36",
+    "seventh": "49",
+    "eighth": "18"
+  },
+  {
+    "date": "2026-12-10",
+    "station": "Đà Nẵng",
+    "special": "76",
+    "first": "31",
+    "second": "13",
+    "third": "57, 46",
+    "fourth": "01, 23, 03, 70, 07, 70, 99",
+    "fifth": "75",
+    "sixth": "15, 48, 46",
+    "seventh": "07",
+    "eighth": "12"
+  },
+  {
+    "date": "2026-12-10",
+    "station": "Đắk Lắk",
+    "special": "21",
+    "first": "22",
+    "second": "10",
+    "third": "50, 48",
+    "fourth": "90, 15, 91, 12, 19, 35, 44",
+    "fifth": "79",
+    "sixth": "06, 88, 51",
+    "seventh": "57",
+    "eighth": "53"
   }
 ]
