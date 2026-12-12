@@ -29937,5 +29937,83 @@
     "sixth": "55, 47, 04",
     "seventh": "19",
     "eighth": "63"
+  },
+  {
+    "date": "2026-12-12",
+    "station": "An Giang",
+    "special": "78",
+    "first": "34",
+    "second": "50",
+    "third": "88, 32",
+    "fourth": "20, 24, 78, 23, 94, 32, 46",
+    "fifth": "59",
+    "sixth": "26, 17, 23",
+    "seventh": "24",
+    "eighth": "97"
+  },
+  {
+    "date": "2026-12-12",
+    "station": "Bình Thuận",
+    "special": "79",
+    "first": "29",
+    "second": "86",
+    "third": "60, 54",
+    "fourth": "61, 48, 21, 98, 29, 98, 56",
+    "fifth": "57",
+    "sixth": "26, 70, 93",
+    "seventh": "12",
+    "eighth": "09"
+  },
+  {
+    "date": "2026-12-12",
+    "station": "Bến Tre",
+    "special": "95",
+    "first": "91",
+    "second": "46",
+    "third": "82, 49",
+    "fourth": "76, 22, 72, 27, 50, 89, 04",
+    "fifth": "28",
+    "sixth": "98, 70, 87",
+    "seventh": "26",
+    "eighth": "63"
+  },
+  {
+    "date": "2026-12-12",
+    "station": "Tiền Giang",
+    "special": "03",
+    "first": "44",
+    "second": "73",
+    "third": "98, 23",
+    "fourth": "74, 71, 06, 61, 89, 46, 93",
+    "fifth": "17",
+    "sixth": "10, 69, 30",
+    "seventh": "31",
+    "eighth": "87"
+  },
+  {
+    "date": "2026-12-12",
+    "station": "Trà Vinh",
+    "special": "96",
+    "first": "19",
+    "second": "88",
+    "third": "78, 87",
+    "fourth": "32, 98, 99, 31, 16, 78, 53",
+    "fifth": "88",
+    "sixth": "97, 79, 15",
+    "seventh": "68",
+    "eighth": "42"
+  },
+  {
+    "date": "2026-12-12",
+    "station": "Vĩnh Long",
+    "special": "62",
+    "first": "50",
+    "second": "69",
+    "third": "94, 32",
+    "fourth": "08, 78, 57, 46, 99, 96, 74",
+    "fifth": "64",
+    "sixth": "21, 56, 24",
+    "seventh": "76",
+    "eighth": "09"
   }
 ]
